@@ -1,7 +1,10 @@
 <header class="border-b border-solid-gray-420">
-  <div class="mx-auto max-w-4xl px-4 py-6">
+  <div class="mx-auto flex max-w-4xl flex-wrap items-center justify-between gap-x-4 gap-y-2 px-4 py-6">
     <a href="{{ .Site.BaseURL }}" class="link text-std-28B-150">
       {{ .Site.Title }}
     </a>
+    {{ if .IsHome }}
+    <a href="https://link.nexus106.com" class="link ml-auto whitespace-nowrap text-std-16N-170">リンク集</a>
+    {{ end }}
   </div>
 </header>
